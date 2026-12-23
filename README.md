@@ -63,7 +63,7 @@
 ### 方式一：直接放进 skills 目录
 
 ```sh
-git clone <本仓库地址> ~/.claude/skills/desksweep
+git clone https://github.com/liora-LYF/desksweep-skill.git ~/.claude/skills/desksweep
 ```
 
 然后在 agent（Claude Code 或任何支持 Agent Skills 格式、能在本机执行 shell 命令的 agent）中：
