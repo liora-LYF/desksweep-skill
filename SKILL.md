@@ -1,6 +1,6 @@
 ---
 name: desksweep
-description: Install, launch, update, or uninstall DeskSweep (桌面扫地机器人), a macOS desktop cleaning robot app forked from RoboDust with four built-in themes (MINIMAL, SPACE, ROVER, ASTRO BOT). Use when the user asks to install or open DeskSweep / 桌面扫地机器人 / RoboDust on a Mac, or wants help cleaning and organizing desktop files while keeping Finder icons in place.
+description: Install, launch, update, or uninstall DeskSweep (桌面扫地机器人), a macOS desktop cleaning robot app with four built-in themes (MINIMAL, SPACE, ROVER, ASTRO BOT). Use when the user asks to install or open DeskSweep / 桌面扫地机器人 on a Mac, or wants help cleaning and organizing desktop files while keeping Finder icons in place.
 ---
 
 # DeskSweep 桌面扫地机器人（GitHub 预编译版）
